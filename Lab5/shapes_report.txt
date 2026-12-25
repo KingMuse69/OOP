@@ -1,0 +1,6 @@
+Line with Circles: (95,112) -> (166,341)
+Line with Circles: (83,289) -> (180,169)
+Line with Circles: (189,163) -> (227,338)
+Cube Frame: [77,142 - 172,350]
+Cube Frame: [107,422 - 217,489]
+Rectangle: [209,74 - 268,163]
